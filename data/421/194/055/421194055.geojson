@@ -13,6 +13,12 @@
     "lbl:bbox":"50.52778,26.19861,50.56778,26.23861",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639949520091: \"ae3d6a03-f1b3-4225-8a31-85d7470620e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":9.0,
@@ -121,6 +127,7 @@
     "wof:concordances":{
         "gn:id":290215,
         "gp:id":1967019,
+        "ovtr:id":"ae3d6a03-f1b3-4225-8a31-85d7470620e9",
         "qs_pg:id":911408,
         "wd:id":"Q248302",
         "wk:page":"Jidhafs"
@@ -137,7 +144,7 @@
         }
     ],
     "wof:id":421194055,
-    "wof:lastmodified":1690857383,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u062c\u062f \u062d\u0641\u0635",
     "wof:parent_id":85669053,
     "wof:placetype":"locality",

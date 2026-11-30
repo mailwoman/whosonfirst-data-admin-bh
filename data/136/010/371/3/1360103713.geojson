@@ -26,6 +26,12 @@
     "lbl:bbox":"50.48694,26.1975,50.52694,26.2375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457333006401: \"a6fb8030-e680-473f-bcd8-e5387b0526a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":290392
+        "gn:id":290392,
+        "ovtr:id":"a6fb8030-e680-473f-bcd8-e5387b0526a7"
     },
     "wof:country":"BH",
     "wof:geomhash":"df6948fc630291c20cb187bfdeb8c1a6",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1360103713,
-    "wof:lastmodified":1566614346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Saybi`",
     "wof:parent_id":-4,
     "wof:placetype":"locality",
